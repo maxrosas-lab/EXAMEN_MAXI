@@ -26,6 +26,8 @@ opt = 0
 if opt == 1:
     def copias_genero(albumes, catalogo, genero):
      print(f"{copias_genero}")
+
+print("ADIOS")
    
  
    
