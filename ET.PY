@@ -10,16 +10,17 @@ catalogo = { "AAN1942": ["25000", "1000"],
              "4L4N W4LK3R": ["30000", "30000"]
 }
 
-print(" =======MENU PRINCIPAL=======")
-print("1.Copias por genero")
-print("2.Busqueda de albumes por rango de precio")
-print("3.Actualizar precio de album")
-print("4.Agregar Album")
-print("5.Eliminar album")
-print("6.Salir")
+def menu_principal():
+ print(" =======MENU PRINCIPAL=======") 
+ print("1.Copias por genero")
+ print("2.Busqueda de albumes por rango de precio")
+ print("3.Actualizar precio de album")
+ print("4.Agregar Album")
+ print("5.Eliminar album")
+ print("6.Salir")
+ menu_principal()
+  int(input("Ingresa una opcion del menu: "))
 
-opt = 0
-def leer_opcion ():
- opt = int(input("Ingresa una opcion del menu: "))
-leer_opcion()
+
+
 
