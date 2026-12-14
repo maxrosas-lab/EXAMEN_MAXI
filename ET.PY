@@ -11,19 +11,23 @@ catalogo = { "AAN1942": ["25000", "1000"],
 }
 
 def leer_opcion():
- print(" =======MENU PRINCIPAL=======") 
- print("1.Copias por genero")
- print("2.Busqueda de albumes por rango de precio")
- print("3.Actualizar precio de album")
- print("4.Agregar Album")
- print("5.Eliminar album")
- print("6.Salir")
- leer_opcion()
-
-while leer_opcion != 6:
-
+    print(" =======MENU PRINCIPAL=======") 
+    print("1.Copias por genero")
+    print("2.Busqueda de albumes por rango de precio")
+    print("3.Actualizar precio de album")
+    print("4.Agregar Album")
+    print("5.Eliminar album")
+    print("6.Salir")
+    opt = int(input("ingresa una opcion del menu: "))
+leer_opcion()
 
 
-
+opt = 0
+if opt == 1:
+    def copias_genero(albumes, catalogo, genero):
+     print(f"{copias_genero}")
+   
+ 
+   
 
 
